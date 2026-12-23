@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path name="hl_cache" path="." />
+    <files-path name="hl_files" path="." />
+    <external-path name="hl_ext" path="." />
+</paths>
